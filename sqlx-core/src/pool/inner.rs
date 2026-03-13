@@ -318,6 +318,7 @@ impl<DB: Database> PoolInner<DB> {
                 "acquired connection"
             );
         }
+        metrics::histogram!("sqlx.pool.acquire.time_ms").record(acquired_after.as_millis() as f64);
 
         Ok(acquired)
     }
