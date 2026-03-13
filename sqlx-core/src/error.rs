@@ -100,8 +100,10 @@ pub enum Error {
     /// because another task encountered too many errors while trying to open a new connection.
     ///
     /// [`Pool::acquire`]: crate::pool::Pool::acquire
-    #[error("pool timed out while waiting for an open connection")]
-    PoolTimedOut,
+    #[error("pool timed out while waiting for an open connection: {action}")]
+    PoolTimedOut {
+        action: String
+    },
 
     /// [`Pool::close`] was called while we were waiting in [`Pool::acquire`].
     ///

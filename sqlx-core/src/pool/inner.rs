@@ -294,7 +294,7 @@ impl<DB: Database> PoolInner<DB> {
             }
         )
             .await
-            .map_err(|_| Error::PoolTimedOut)??;
+            .map_err(|_| Error::PoolTimedOut { action: "acquire".to_string() })??;
 
         let acquired_after = acquire_started_at.elapsed();
 
@@ -385,7 +385,7 @@ impl<DB: Database> PoolInner<DB> {
                 Ok(Err(e)) => return Err(e),
 
                 // timed out
-                Err(_) => return Err(Error::PoolTimedOut),
+                Err(_) => return Err(Error::PoolTimedOut { action: "connect".to_string() }),
             }
 
             // If the connection is refused, wait in exponentially
@@ -430,8 +430,8 @@ impl<DB: Database> PoolInner<DB> {
         match self.try_min_connections(deadline).await {
             Ok(()) => (),
             Err(Error::PoolClosed) => (),
-            Err(Error::PoolTimedOut) => {
-                tracing::debug!("unable to complete `min_connections` maintenance before deadline")
+            Err(Error::PoolTimedOut { action }) => {
+                tracing::debug!("unable to complete `min_connections` maintenance before deadline: {action}")
             }
             Err(error) => tracing::debug!(%error, "error while maintaining min_connections"),
         }

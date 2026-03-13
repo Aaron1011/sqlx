@@ -652,7 +652,7 @@ impl FusedFuture for CloseEvent {
 fn deadline_as_timeout(deadline: Instant) -> Result<Duration, Error> {
     deadline
         .checked_duration_since(Instant::now())
-        .ok_or(Error::PoolTimedOut)
+        .ok_or(Error::PoolTimedOut { action: "deadline_as_timeout".to_string() })
 }
 
 #[test]
