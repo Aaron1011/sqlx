@@ -279,7 +279,7 @@ impl<DB: Database> PoolInner<DB> {
                             // This can happen for a child pool that's at its connection limit,
                             // or if the pool was closed between `acquire_permit()` and
                             // `try_increment_size()`.
-                            tracing::debug!("woke but was unable to acquire idle connection or open new one; retrying");
+                            tracing::error!("woke but was unable to acquire idle connection or open new one; retrying");
                             // If so, we're likely in the current-thread runtime if it's Tokio,
                             // and so we should yield to let any spawned return_to_pool() tasks
                             // execute.
