@@ -1,0 +1,13 @@
+/home/aaron/repos/sqlx/target-rust-analyzer/debug/deps/libargon2-f91305b277d1fb3e.rmeta: /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/lib.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/algorithm.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/block.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/error.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/instance.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/memory.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/params.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/version.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/../README.md
+
+/home/aaron/repos/sqlx/target-rust-analyzer/debug/deps/argon2-f91305b277d1fb3e.d: /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/lib.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/algorithm.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/block.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/error.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/instance.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/memory.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/params.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/version.rs /home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/../README.md
+
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/lib.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/algorithm.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/block.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/error.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/instance.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/memory.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/params.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/version.rs:
+/home/aaron/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/argon2-0.4.1/src/../README.md:

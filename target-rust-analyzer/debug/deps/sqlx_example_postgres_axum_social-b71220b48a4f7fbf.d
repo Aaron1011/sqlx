@@ -1,0 +1,11 @@
+/home/aaron/repos/sqlx/target-rust-analyzer/debug/deps/libsqlx_example_postgres_axum_social-b71220b48a4f7fbf.rmeta: examples/postgres/axum-social-with-tests/src/lib.rs examples/postgres/axum-social-with-tests/src/http/mod.rs examples/postgres/axum-social-with-tests/src/http/error.rs examples/postgres/axum-social-with-tests/src/http/post/mod.rs examples/postgres/axum-social-with-tests/src/http/post/comment.rs examples/postgres/axum-social-with-tests/src/http/user.rs examples/postgres/axum-social-with-tests/src/password.rs
+
+/home/aaron/repos/sqlx/target-rust-analyzer/debug/deps/sqlx_example_postgres_axum_social-b71220b48a4f7fbf.d: examples/postgres/axum-social-with-tests/src/lib.rs examples/postgres/axum-social-with-tests/src/http/mod.rs examples/postgres/axum-social-with-tests/src/http/error.rs examples/postgres/axum-social-with-tests/src/http/post/mod.rs examples/postgres/axum-social-with-tests/src/http/post/comment.rs examples/postgres/axum-social-with-tests/src/http/user.rs examples/postgres/axum-social-with-tests/src/password.rs
+
+examples/postgres/axum-social-with-tests/src/lib.rs:
+examples/postgres/axum-social-with-tests/src/http/mod.rs:
+examples/postgres/axum-social-with-tests/src/http/error.rs:
+examples/postgres/axum-social-with-tests/src/http/post/mod.rs:
+examples/postgres/axum-social-with-tests/src/http/post/comment.rs:
+examples/postgres/axum-social-with-tests/src/http/user.rs:
+examples/postgres/axum-social-with-tests/src/password.rs:
